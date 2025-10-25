@@ -58,7 +58,7 @@ git checkout -b <branch-name> <commit-hash>
 
 **Example:**
 ```bash
-git checkout -b hotfix/urgent-fix abc1234
+git checkout -b hotfix/urgent-fix a1b2c3d
 ```
 
 ### Branch Naming Conventions
@@ -159,6 +159,6 @@ When contributing to this repository:
 3. Push your branch to the remote repository
 4. Create a pull request for review
 
-## License
+## About
 
 This is a learning repository for Python programming.
